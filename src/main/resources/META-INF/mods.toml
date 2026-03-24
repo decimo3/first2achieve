@@ -1,0 +1,36 @@
+# See https://docs.minecraftforge.net/en/1.21.x/gettingstarted/modfiles/#modstoml
+# There are lots of things you can do with the mods.toml, and not all fields are included with this MDK
+# References: https://github.com/MinecraftForge/MDKExamples
+
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/decimo3/first2achieve/" #optional
+#clientSideOnly=true #optional, default=false
+
+[[mods]]
+modId="first2achieve"
+version="1.0.0"
+displayName="First To Achieve"
+#updateJSONURL="https://example.com/updates.json" #optional
+#displayURL="https://example.com/" #optional
+#logoFile="first2achieve.png" #optional
+#credits="" #optional
+authors="decimo3" #optional
+#displayTest="MATCH_VERSION" #optional, default=MATCH_VERSION when not clientSideOnly, else IGNORE_ALL_VERSION
+
+description='''Turn every advancement into a competitive race where only the fastest player can claim each achievement. Once unlocked, it’s gone forever—so every decision counts in the battle to be first.'''
+
+[[dependencies.first2achieve]] #recommended
+    modId="forge"
+    mandatory=true
+    versionRange="[61,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.first2achieve]] #recommended
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.11,1.22,)"
+    ordering="NONE"
+    side="BOTH"
